@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
@@ -160,6 +161,18 @@
             transform: scale(1.03);
         }
 
+        /* Botón de música */
+        .boton-musica {
+            background: linear-gradient(135deg, #75aeca, #82c99a);
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            border-radius: 25px;
+            font-size: 15px;
+            cursor: pointer;
+            margin: 10px auto 20px;
+        }
+
         .final {
             color: #777;
             font-size: 14px;
@@ -185,6 +198,12 @@
 
 <body>
 
+    <!-- Música de la invitación -->
+    <audio id="musica" autoplay loop preload="auto">
+        <source src="musica.mp3.mpeg" type="audio/mpeg">
+        Tu navegador no soporta audio.
+    </audio>
+
     <main class="invitacion">
 
         <div class="decoracion">🧚🏻‍♀️ ✨ 🧚🏻‍♀️</div>
@@ -194,6 +213,15 @@
         <p class="subtitulo">
             A celebrar una tarde mágica llena de alegría.
         </p>
+
+        <!-- Botón para activar la música si el navegador la bloquea -->
+        <button
+            type="button"
+            id="botonMusica"
+            class="boton-musica"
+            style="display:none;">
+            🎵 Escuchar música 💗
+        </button>
 
         <!-- Leah -->
         <section class="cumpleanera">
@@ -237,14 +265,6 @@
                     required
                 >
 
-                <input
-                    type="number"
-                    name="personas"
-                    placeholder="¿Cuántas personas asistirán?"
-                    min="1"
-                    required
-                >
-
                 <textarea
                     name="mensaje"
                     placeholder="Déjanos un mensajito (opcional)"
@@ -262,6 +282,34 @@
         </p>
 
     </main>
+
+    <!-- Control de reproducción -->
+    <script>
+        const musica = document.getElementById("musica");
+        const botonMusica = document.getElementById("botonMusica");
+
+        // Intentar reproducir automáticamente
+        window.addEventListener("load", function() {
+
+            musica.play().then(() => {
+                botonMusica.style.display = "none";
+            }).catch(() => {
+                botonMusica.style.display = "inline-block";
+            });
+
+        });
+
+        // Reproducir al tocar el botón
+        botonMusica.addEventListener("click", function() {
+
+            musica.play().then(() => {
+                botonMusica.style.display = "none";
+            }).catch(error => {
+                console.log("No se pudo reproducir el audio", error);
+            });
+
+        });
+    </script>
 
 </body>
 </html>

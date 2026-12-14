@@ -1,370 +1,267 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <meta property="og:title" content="¡Leah y Lucia te invitan!">
-  <meta property="og:description" content="Ven a celebrar con nosotras un día mágico.">
-  <meta property="og:image" content="https://estradabrittany68-spec.github.io/Fiesta-leah/tinkerbell.jpg">
+    <title>¡Leah y Lucia te invitan!</title>
 
-  <title>Invitación de Leah y Lucia</title>
+    <!-- Vista previa de WhatsApp -->
+    <meta property="og:title" content="🧚🏻‍♀️ ¡Leah y Lucia te invitan a su fiesta!">
+    <meta property="og:description" content="¡Ven a celebrar los 7 años de Leah y los 5 años de Lucia! 💙💚">
+    <meta property="og:image" content="https://estradabrittany68-spec.github.io/Fiesta-leah/tinkerbell.jpg">
+    <meta property="og:image:alt" content="Invitación de cumpleaños de Leah y Lucia">
+    <meta property="og:url" content="https://estradabrittany68-spec.github.io/Fiesta-leah/">
+    <meta name="twitter:card" content="summary_large_image">
 
-  <style>
-    * {
-      box-sizing: border-box;
-    }
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-    body {
-      margin: 0;
-      min-height: 100vh;
-      padding: 25px 12px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      font-family: 'Trebuchet MS', sans-serif;
+        body {
+            min-height: 100vh;
+            font-family: 'Trebuchet MS', sans-serif;
+            background-image:
+                linear-gradient(rgba(255,255,255,0.25), rgba(255,255,255,0.25)),
+                url("tinkerbell.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            padding: 25px 12px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
 
-      background-image:
-        linear-gradient(rgba(255,255,255,0.30), rgba(255,255,255,0.30)),
-        url("tinkerbell.jpg");
+        .invitacion {
+            width: 100%;
+            max-width: 470px;
+            padding: 30px 22px;
+            text-align: center;
+            border-radius: 25px;
+            background: rgba(255, 255, 255, 0.88);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.20);
+            border: 3px solid rgba(255,255,255,0.9);
+        }
 
-      background-size: cover;
-      background-position: center;
-      background-repeat: no-repeat;
-      background-attachment: fixed;
-      color: #53616b;
-    }
+        .titulo {
+            color: #639bba;
+            font-size: 27px;
+            margin-bottom: 10px;
+        }
 
-    .invitacion {
-      width: 100%;
-      max-width: 500px;
-      padding: 28px 22px;
-      text-align: center;
-      background: rgba(255,255,255,0.91);
-      border: 3px solid white;
-      border-radius: 28px;
-      box-shadow: 0 8px 30px rgba(80,120,150,0.18);
-    }
+        .subtitulo {
+            color: #666;
+            font-size: 16px;
+            margin-bottom: 20px;
+        }
 
-    h1 {
-      font-size: 30px;
-      color: #7a9dba;
-      margin: 8px 0 20px;
-    }
+        .decoracion {
+            font-size: 25px;
+            margin: 10px 0;
+        }
 
-    .mensaje {
-      font-size: 17px;
-      line-height: 1.6;
-      margin: 18px 0;
-    }
+        .cumpleanera {
+            margin: 22px 0;
+        }
 
-    .cumpleanera {
-      margin: 25px 0;
-    }
+        .cumpleanera img {
+            width: 145px;
+            height: 145px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.18);
+        }
 
-    .foto {
-      width: 190px;
-      max-width: 80%;
-      height: 170px;
-      object-fit: contain;
-      display: block;
-      margin: 0 auto 10px;
-    }
+        .leah {
+            color: #398bc5;
+            font-size: 34px;
+            margin-top: 10px;
+        }
 
-    .leah {
-      color: #5599df;
-      font-size: 43px;
-      font-weight: bold;
-      margin: 5px 0;
-    }
+        .lucia {
+            color: #54a96c;
+            font-size: 34px;
+            margin-top: 10px;
+        }
 
-    .edad-leah {
-      color: #5599df;
-      font-size: 20px;
-      font-weight: bold;
-    }
+        .edad {
+            color: #777;
+            font-size: 18px;
+            margin-top: 5px;
+        }
 
-    .lucia {
-      color: #65ad75;
-      font-size: 43px;
-      font-weight: bold;
-      margin: 5px 0;
-    }
+        .mensaje {
+            color: #555;
+            font-size: 17px;
+            line-height: 1.6;
+            margin: 22px 0;
+        }
 
-    .edad-lucia {
-      color: #65ad75;
-      font-size: 20px;
-      font-weight: bold;
-    }
+        .detalles {
+            background: rgba(220, 240, 247, 0.75);
+            border-radius: 18px;
+            padding: 18px 12px;
+            margin: 20px 0;
+            color: #476b7e;
+            line-height: 1.9;
+            font-size: 16px;
+        }
 
-    .detalles {
-      background: #f0f8ff;
-      border-radius: 20px;
-      padding: 18px 12px;
-      margin: 25px 0;
-      line-height: 1.9;
-      font-size: 16px;
-    }
+        .detalles strong {
+            color: #397b9c;
+        }
 
-    .detalles p {
-      margin: 5px 0;
-    }
+        .confirmacion {
+            margin-top: 22px;
+        }
 
-    h2 {
-      color: #83a9b9;
-      font-size: 22px;
-    }
+        .confirmacion h2 {
+            color: #639bba;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
 
-    input, select {
-      width: 100%;
-      padding: 13px;
-      margin: 8px 0;
-      border: 1px solid #c9dfdf;
-      border-radius: 12px;
-      font-size: 15px;
-      background: white;
-    }
+        input, textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 8px 0;
+            border: 1px solid #b9d6df;
+            border-radius: 12px;
+            font-family: inherit;
+            font-size: 15px;
+            outline: none;
+        }
 
-    button {
-      width: 100%;
-      padding: 14px;
-      margin-top: 12px;
-      background: linear-gradient(90deg, #83b8ed, #8acb9a);
-      color: white;
-      border: none;
-      border-radius: 14px;
-      font-size: 17px;
-      font-weight: bold;
-      cursor: pointer;
-    }
+        textarea {
+            resize: vertical;
+            min-height: 75px;
+        }
 
-    button:hover {
-      opacity: 0.9;
-    }
+        button {
+            background: #75aeca;
+            color: white;
+            border: none;
+            padding: 13px 25px;
+            border-radius: 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 10px;
+            transition: 0.3s;
+        }
 
-    .musica {
-      margin: 22px 0;
-    }
+        button:hover {
+            background: #528eac;
+            transform: scale(1.03);
+        }
 
-    .boton-musica {
-      max-width: 260px;
-      background: linear-gradient(90deg, #83b8ed, #8acb9a);
-    }
+        .final {
+            color: #777;
+            font-size: 14px;
+            margin-top: 22px;
+        }
 
-    #respuesta {
-      margin-top: 15px;
-      font-weight: bold;
-    }
+        @media (max-width: 400px) {
+            .titulo {
+                font-size: 23px;
+            }
 
-    .final {
-      margin-top: 22px;
-      color: #8ba6ae;
-      font-size: 15px;
-    }
+            .leah, .lucia {
+                font-size: 29px;
+            }
 
-    @media (max-width: 380px) {
-      .leah, .lucia {
-        font-size: 36px;
-      }
-
-      h1 {
-        font-size: 26px;
-      }
-    }
-  </style>
+            .cumpleanera img {
+                width: 125px;
+                height: 125px;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-  <main class="invitacion">
-
-    <h1>¡Estás invitado!</h1>
-
-    <p class="mensaje">
-      Queremos compartir contigo un día lleno de magia,
-      alegría y diversión.
-      ¡Acompáñanos a celebrar!
-    </p>
-
-    <!-- CUMPLEAÑOS DE LEAH -->
-
-    <section class="cumpleanera">
-
-      <img
-        class="foto"
-        src="Periwinckle.jpg"
-        alt="Periwinkle"
-      >
-
-      <div class="leah">Leah</div>
-
-      <div class="edad-leah">
-        ¡Cumple 7 años!
-      </div>
-
-    </section>
-
-    <div style="font-size: 30px; color: #86dbb8;">
-      Y
-    </div>
-
-    <!-- CUMPLEAÑOS DE LUCIA -->
-
-    <section class="cumpleanera">
-
-      <img
-        class="foto"
-        src="Lucia.jpg"
-        alt="Lucia"
-      >
-
-      <div class="lucia">Lucia</div>
-
-      <div class="edad-lucia">
-        ¡Cumple 5 años!
-      </div>
-
-    </section>
-
-    <!-- DATOS DE LA FIESTA -->
-
-    <div class="detalles">
-
-      <p>📅 <strong>Domingo 20 de diciembre de 2026</strong></p>
-
-      <p>⏰ <strong>11:00 a. m.</strong></p>
-
-      <p>📍 <strong>Wenslao Domingues, colonia La Isla #5</strong></p>
-
-    </div>
-
-    <!-- REPRODUCTOR DE MUSICA -->
-
-    <div class="musica">
-
-      <audio id="cancion" loop>
-        <source src="musica.mp3" type="audio/mpeg">
-        Tu navegador no puede reproducir este audio.
-      </audio>
-
-      <button
-        class="boton-musica"
-        id="botonMusica"
-        type="button"
-      >
-        🎵 Escuchar música
-      </button>
-
-    </div>
-
-    <!-- CONFIRMACION DE ASISTENCIA -->
-
-    <h2>Confirma tu asistencia 💌</h2>
-
-    <form id="formulario">
-
-      <input
-        type="text"
-        name="nombre"
-        placeholder="Nombre de quien asistirá"
-        required
-      >
-
-      <select name="asistencia" required>
-        <option value="">¿Podrás acompañarnos?</option>
-        <option value="Sí asistiré">¡Sí, ahí estaré!</option>
-        <option value="No podré asistir">No podré asistir</option>
-      </select>
-
-      <button type="submit">
-        Confirmar asistencia
-      </button>
-
-    </form>
-
-    <p id="respuesta"></p>
-
-    <div class="final">
-      ¡Esperamos verte para celebrar juntas!
-      <p>Con cariño, Leah y Lucia 💙💚</p>
-    </div>
-
-  </main>
-
-  <script>
-
-    // REPRODUCIR Y PAUSAR MUSICA
-
-    const cancion = document.getElementById("cancion");
-    const botonMusica = document.getElementById("botonMusica");
-
-    botonMusica.addEventListener("click", async () => {
-
-      if (cancion.paused) {
-
-        try {
-          await cancion.play();
-          botonMusica.textContent = "⏸ Pausar música";
-
-        } catch (error) {
-          botonMusica.textContent = "No se pudo reproducir";
-        }
-
-      } else {
-
-        cancion.pause();
-        botonMusica.textContent = "🎵 Escuchar música";
-
-      }
-
-    });
-
-    // FORMULARIO DE CONFIRMACION
-
-    const formulario = document.getElementById("formulario");
-    const respuesta = document.getElementById("respuesta");
-
-    formulario.addEventListener("submit", async function(event) {
-
-      event.preventDefault();
-
-      respuesta.textContent = "Enviando confirmación...";
-
-      const datos = new FormData(formulario);
-
-      try {
-
-        const envio = await fetch(
-          "https://formspree.io/f/xnpvdgly",
-          {
-            method: "POST",
-            body: datos,
-            headers: {
-              "Accept": "application/json"
-            }
-          }
-        );
-
-        if (envio.ok) {
-
-          respuesta.textContent = "¡Gracias por confirmar! 💙💚";
-          formulario.reset();
-
-        } else {
-
-          respuesta.textContent = "No se pudo enviar. Intenta nuevamente.";
-
-        }
-
-      } catch (error) {
-
-        respuesta.textContent = "Hubo un problema. Revisa tu conexión.";
-
-      }
-
-    });
-
-  </script>
+    <main class="invitacion">
+
+        <div class="decoracion">🧚🏻‍♀️ ✨ 🧚🏻‍♀️</div>
+
+        <h1 class="titulo">¡Estás invitado!</h1>
+
+        <p class="subtitulo">
+            A celebrar una tarde mágica llena de alegría.
+        </p>
+
+        <!-- Leah -->
+        <section class="cumpleanera">
+            <img src="Periwinckle.jpg" alt="Periwinkle">
+            <h2 class="leah">Leah</h2>
+            <p class="edad">¡Cumple 7 años! 💙</p>
+        </section>
+
+        <div class="decoracion">🦋 🌸 🦋</div>
+
+        <!-- Lucia -->
+        <section class="cumpleanera">
+            <img src="Lucia.jpg" alt="Lucia">
+            <h2 class="lucia">Lucia</h2>
+            <p class="edad">¡Cumple 5 años! 💚</p>
+        </section>
+
+        <p class="mensaje">
+            Queremos compartir contigo este día tan especial.
+            ¡Acompáñanos a celebrar nuestros cumpleaños!
+        </p>
+
+        <div class="detalles">
+            <p>📅 <strong>Domingo 20 de diciembre de 2026</strong></p>
+            <p>⏰ <strong>11:00 de la mañana</strong></p>
+            <p>📍 <strong>Wenslao Domingues, colonia La Isla #5</strong></p>
+        </div>
+
+        <div class="decoracion">✨ 🧚🏻‍♀️ 🌷 ✨</div>
+
+        <!-- Confirmación -->
+        <section class="confirmacion">
+            <h2>¡Confirma tu asistencia!</h2>
+
+            <form action="https://formspree.io/f/xnpvdgly" method="POST">
+
+                <input
+                    type="text"
+                    name="nombre"
+                    placeholder="Tu nombre"
+                    required
+                >
+
+                <input
+                    type="number"
+                    name="personas"
+                    placeholder="¿Cuántas personas asistirán?"
+                    min="1"
+                    required
+                >
+
+                <textarea
+                    name="mensaje"
+                    placeholder="Déjanos un mensajito (opcional)"
+                ></textarea>
+
+                <button type="submit">
+                    Confirmar asistencia 💌
+                </button>
+
+            </form>
+        </section>
+
+        <p class="final">
+            ¡Te esperamos para vivir una celebración mágica! 💙💚
+        </p>
+
+    </main>
 
 </body>
 </html>
